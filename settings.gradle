@@ -1,0 +1,6 @@
+
+rootProject.name = 'grpc-practice'
+
+include 'grpc-interface'
+include 'grpc-server'
+include 'grpc-client'

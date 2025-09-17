@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+// 생성될 Java 클래스의 패키지 경로
+option java_package = "com.example.grpc.lib";
+// 모든 메시지를 하나의 외부 클래스로 묶을지 여부
+option java_multiple_files = true;
+
+// 서비스 정의
+service GreetingService {
+  // 간단한 인사 메시지를 보내는 단항 RPC
+  rpc greet(GreetingRequest) returns (GreetingResponse);
+}
+
+// 요청 메시지 포맷
+message GreetingRequest {
+  string name = 1;
+}
+
+// 응답 메시지 포맷
+message GreetingResponse {
+  string greeting = 1;
+}
